@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvAverage" type="id" />
+    <item name="btnAddMovie" type="id" />
+    <item name="btnViewReview" type="id" />
+    <item name="btnBack" type="id" />
+    <item name="movieList" type="id" />
+</resources>
